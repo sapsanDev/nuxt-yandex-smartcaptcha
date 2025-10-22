@@ -1,0 +1,68 @@
+{
+  "name": "nuxt-yandex-smartcaptcha",
+  "version": "1.0.1",
+  "description": "Yandex SmartCaptcha integration for Nuxt 3",
+  "keywords": [
+    "nuxt",
+    "nuxt3",
+    "nuxt-module",
+    "yandex",
+    "captcha",
+    "smartcaptcha",
+    "security",
+    "verification"
+  ],
+  "homepage": "https://github.com/sapsanDev/nuxt-yandex-smartcaptcha#readme",
+  "bugs": {
+    "url": "https://github.com/sapsanDev/nuxt-yandex-smartcaptcha/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sapsanDev/nuxt-yandex-smartcaptcha.git"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "SAPSAN"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./dist/module.mjs",
+    "./module": "./dist/module.mjs",
+    "./*": "./dist/*"
+  },
+  "main": "./dist/module.mjs",
+  "module": "./dist/module.mjs",
+  "types": "./dist/types.d.mts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "prepack": "nuxt-module-build build",
+    "dev": "nuxi dev playground",
+    "dev:build": "nuxi build playground",
+    "dev:prepare": "nuxt-module-build build --stub && nuxi prepare playground",
+    "build": "nuxt-module-build build",
+    "lint": "eslint .",
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "@nuxt/kit": "^4.0.3",
+    "defu": "^6.1.4"
+  },
+  "devDependencies": {
+    "@nuxt/module-builder": "^1.0.2",
+    "@nuxt/schema": "^4.0.3",
+    "@types/node": "^24.3.0",
+    "eslint": "^8.52.0",
+    "nuxt": "^4.0.3",
+    "typescript": "~5.9.2",
+    "vue-tsc": "^3.1.1"
+  },
+  "peerDependencies": {
+    "nuxt": "^4.0.3",
+    "vue": "^3.3.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
