@@ -207,7 +207,6 @@ export default defineEventHandler(async (event) => {
 |-----------|------|---------|-------------|
 | `sitekey` | `string` | - | **Required** Site key |
 | `lang` | `string` | `'ru'` | Interface language |
-| `theme` | `'light' \| 'dark'` | `'light'` | Theme |
 | `webview` | `boolean` | `false` | Webview mode |
 | `test` | `boolean` | `false` | Test mode |
 | `invisible` | `boolean` | `false` | Invisible mode |
@@ -222,7 +221,6 @@ export default defineEventHandler(async (event) => {
 |------|------|---------|-------------|
 | `containerId` | `string` | `'yandex-smartcaptcha-container'` | Container ID |
 | `sitekey` | `string` | - | Site key (overrides config) |
-| `theme` | `'light' \| 'dark'` | - | Captcha theme |
 | `lang` | `'ru' \| 'en' \| 'be' \| 'kk' \| 'tt' \| 'uk' \| 'uz'` | - | Interface language |
 | `webview` | `boolean` | - | Webview mode |
 | `test` | `boolean` | - | Test mode |
@@ -266,5 +264,6 @@ export default defineEventHandler(async (event) => {
 - Ensure autoLoad: true in config
 
 ## 📄 License
+
 
 MIT
