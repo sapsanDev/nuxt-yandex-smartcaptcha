@@ -35,7 +35,6 @@ export default defineNuxtPlugin((nuxtApp) => {
     })
   }
 
-  // Автозагрузка скрипта если включена
   if (process.client && config.autoLoad) {
     nuxtApp.hook('app:mounted', () => {
       loadScript().catch(console.error)

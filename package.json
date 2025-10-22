@@ -1,7 +1,7 @@
 {
   "name": "nuxt-yandex-smartcaptcha",
-  "version": "1.0.1",
-  "description": "Yandex SmartCaptcha integration for Nuxt 3",
+  "version": "1.0.2",
+  "description": "Yandex SmartCaptcha integration for Nuxt 3/4",
   "keywords": [
     "nuxt",
     "nuxt3",

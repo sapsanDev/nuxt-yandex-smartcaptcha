@@ -2,11 +2,11 @@
 
 # Nuxt Yandex SmartCaptcha
 
-A Nuxt 3 module providing integration with Yandex SmartCaptcha. Supports both visual widgets and programmatic captcha execution.
+A Nuxt 3/4 module providing integration with Yandex SmartCaptcha. Supports both visual widgets and programmatic captcha execution.
 
 ## 🌟 Features
 
-- ✅ Nuxt 3 support
+- ✅ Nuxt 3/4 support
 - ✅ TypeScript ready
 - ✅ Flexible configuration via config and props
 - ✅ Auto-load script
@@ -265,6 +265,4 @@ export default defineEventHandler(async (event) => {
 
 ## 📄 License
 
-
 MIT
-

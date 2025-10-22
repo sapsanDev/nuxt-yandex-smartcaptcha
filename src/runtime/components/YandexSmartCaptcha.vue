@@ -3,6 +3,8 @@
 </template>
 
 <script setup lang="ts">
+import { onUnmounted } from 'vue'
+
   interface Props {
     containerId?: string
     sitekey?: string
@@ -35,7 +37,7 @@
 
   const config = useRuntimeConfig().public.yandexSmartCaptcha
   const captchaContainer = ref<HTMLElement>()
-  const widgetId = ref<string>()
+  const widgetId = ref<number>()
 
   const { $yandexSmartCaptcha } = useNuxtApp();
 
@@ -107,7 +109,7 @@
 
   const execute = async () =>{
     try {
-      if (widgetId.value && window.smartCaptcha) {
+      if (widgetId.value >= 0 && window.smartCaptcha) {
         window.smartCaptcha.execute(widgetId.value)
       }
     } catch (error) {
@@ -116,13 +118,19 @@
   }
 
   const reset = () => {
-    if (widgetId.value && window.smartCaptcha) {
+    if (widgetId.value >= 0 && window.smartCaptcha) {
       window.smartCaptcha.reset(widgetId.value)
     }
   }
 
+  const destroy = () => {
+    if (widgetId.value >= 0 && window.smartCaptcha) {
+      window.smartCaptcha.destroy(widgetId.value)
+    }
+  }
+
   const getResponse = (): string => {
-    if (widgetId.value && window.smartCaptcha) {
+    if (widgetId.value >= 0 && window.smartCaptcha) {
       return window.smartCaptcha.getResponse(widgetId.value)
     }
     return ''
@@ -148,9 +156,14 @@
     }
   })
 
+  onUnmounted(()=> {
+    destroy()
+  })
+
   defineExpose({
     execute,
     reset,
+    destroy,
     getResponse,
     widgetId,
     initCaptcha
