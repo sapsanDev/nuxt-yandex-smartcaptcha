@@ -33,11 +33,11 @@ export default defineNuxtConfig({
     
     // Optional parameters
     lang: 'en',
-    theme: 'light',
     webview: false,
     test: false,
     invisible: false,
-    shieldPosition: 'bottom',
+    shieldPosition: 'bottom-right',
+    hideShield: false,
     autoLoad: true,
     onLoadCallback: 'onYandexCaptchaLoad'
   }
@@ -267,3 +267,4 @@ export default defineEventHandler(async (event) => {
 
 
 MIT
+
